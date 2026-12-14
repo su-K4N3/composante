@@ -5,7 +5,7 @@ import MyProjects from "./pages/my-projects/MyProjects";
 
 function App() {
   return (
-    <div className="flex flex-col w-full h-auto">
+    <div className="mx-auto w-full max-w-7xl">
       <LandingPage />
       <MiddleNavbar />
       <MyProjects />

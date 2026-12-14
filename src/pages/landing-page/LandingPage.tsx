@@ -2,12 +2,12 @@ import Navbar from "@/common-components/navbar/Navbar";
 import Heading from "./Heading";
 import Description from "./Description";
 import Designation from "./Designation";
-import MiddleNavbar from "@/common-components/navbar/MiddleNavbar";
+// import MiddleNavbar from "@/common-components/navbar/MiddleNavbar";
 import LandingPageFooter from "./LandingPageFooter";
 
 const LandingPage = () => {
   return (
-    <div className="h-auto w-full flex bg-red-600 p-2">
+    <div className="h-auto w-auto flex bg-red-600 p-2">
       <div className="h-full w-full flex flex-col">
         <Navbar />
         <div className="h-auto w-auto mt-10">
