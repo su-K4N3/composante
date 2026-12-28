@@ -15,3 +15,17 @@ body {
   /* Option B: Create a dedicated font-inter utility class */
   --font-inter: "Inter", sans-serif;
 }
+
+:root {
+  --primary: oklch(0.205 0 0); /* near black */
+  --primary-foreground: oklch(0.985 0 0); /* text on primary */
+  --muted: oklch(0.92 0 0); /* light grey */
+  --muted-foreground: oklch(0.556 0 0); /* grey text */
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+}
